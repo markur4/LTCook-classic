@@ -2,9 +2,9 @@
 
 - **Design** · The agreed first-version design is reflected in the scope below.
 - **Status** · Implementation, combined review, and local verification complete.
-- **Delivery** · [PR #178](https://github.com/markur4/LTCook/pull/178)
+- **Delivery** · [PR #178](https://github.com/markur4/LTCook-classic/pull/178)
 - **Goal** · Make occasional model upgrades possible from LTCook and show which model each alias resolves to.
-- **Issue** · https://github.com/markur4/LTCook/issues/176
+- **Issue** · https://github.com/markur4/LTCook-classic/issues/176
 
 ## Overview
 
@@ -82,7 +82,7 @@ Total agreed estimate with verification extensions is **+879 −26 lines**. The 
 ### Integration and delivery
 
 - **Git strategy** · After implementation approval, use a single clean Pass worktree and branch proposed as `codex/model-aliases`. Use supported runtime worktree handling where available and the established Git route otherwise. The remote `origin/main` observed during planning is `092e54364fff5aa1e99614eba312c116af40f53b`. Verify the current remote tip again at kickoff and record the actual base. Keep existing worktrees and the docs reorganization with their owners.
-- **Work records** · Recheck GitHub issue matches at kickoff. Record the approved feature using the existing issue and scheduling conventions. [Issue #100](https://github.com/markur4/LTCook/issues/100) is nearby model-contract cleanup and remains separate. Put the active TODO beside the repository copy of this plan. Reconcile the issue, backlog, plan, checklist, and changelog at integration.
+- **Work records** · Recheck GitHub issue matches at kickoff. Record the approved feature using the existing issue and scheduling conventions. [Issue #100](https://github.com/markur4/LTCook-classic/issues/100) is nearby model-contract cleanup and remains separate. Put the active TODO beside the repository copy of this plan. Reconcile the issue, backlog, plan, checklist, and changelog at integration.
 - **Commits and PR** · The coordinator makes signed scoped commits after owners release their paths. Apply the repository's explicit signing fallback only when a configured signer outage is confirmed and the target permits it. Publish the first meaningful commit and open one draft PR against `main`. Publish every later Pass commit and synchronize verified user comments after coding, before review and before merge. Report actual contributors, models, checked trees, review and synchronization evidence in the PR.
 - **Merge and cleanup** · Require the single combined Code Reviewer Task, the observed local verification results, and expected source and target tips before the normal merge-commit route into `main`. The current committed `RELEASE_REQUIRE_CI` is `false`. Record hosted results independently and apply the effective committed policy at integration. Reconcile the PR and remove only the released Pass branch and worktree after successful integration. Preserve them on a failed integration. The delivery scope ends at reviewed integration and cleanup. Release and deployment require separate authorization.
 - **User availability** · Obtain final approval of this plan before implementation. Raise consequential scope changes or integration authority issues if discovered. The verification scope and first-version compatibility decision are already agreed.

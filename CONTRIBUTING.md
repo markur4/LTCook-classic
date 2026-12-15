@@ -28,7 +28,7 @@ detailed environment, packaging, and verification guidance.
 
 # Before starting
 
-Check [existing issues](https://github.com/markur4/LTCook/issues) and
+Check [existing issues](https://github.com/markur4/LTCook-classic/issues) and
 [BACKLOG.md](BACKLOG.md) for overlapping work. Read the relevant component in
 [Explanations](docs/Explanations.md), inspect its source and tests, and preserve
 unrelated changes. Coding agents must also follow [AGENTS.md](AGENTS.md) and the
@@ -85,7 +85,7 @@ Use `Deferred` for repository-owned work deliberately postponed. Use
 `waiting-on-upstream` for a committed integration blocked by a specific
 dependency change. Keep that issue open with the blocker link and condition
 for resuming. Keep it outside planned Passes and the ready view. During each
-dependency upgrade, review both [Waiting on upstream](https://github.com/markur4/LTCook/issues?q=is%3Aissue%20is%3Aopen%20label%3Awaiting-on-upstream) and the
+dependency upgrade, review both [Waiting on upstream](https://github.com/markur4/LTCook-classic/issues?q=is%3Aissue%20is%3Aopen%20label%3Awaiting-on-upstream) and the
 dependency-upgrade checklist. Record what cleared and what still blocks progress.
 
 For a capability to watch, record the problem, expected outcome, evidence,
@@ -93,7 +93,7 @@ reopening condition, issue link, and last-check date and dependency revision in
 the upgrade checklist. Verify the record and add its link to the original
 issue before closing the issue as not planned.
 
-[Ready](https://github.com/markur4/LTCook/issues?q=is%3Aissue%20is%3Aopen%20label%3Aaccepted%20-label%3ADeferred%20-label%3Awaiting-on-upstream%20-label%3A%22needs%20info%22) · [Waiting on upstream](https://github.com/markur4/LTCook/issues?q=is%3Aissue%20is%3Aopen%20label%3Awaiting-on-upstream)
+[Ready](https://github.com/markur4/LTCook-classic/issues?q=is%3Aissue%20is%3Aopen%20label%3Aaccepted%20-label%3ADeferred%20-label%3Awaiting-on-upstream%20-label%3A%22needs%20info%22) · [Waiting on upstream](https://github.com/markur4/LTCook-classic/issues?q=is%3Aissue%20is%3Aopen%20label%3Awaiting-on-upstream)
 
 ## Backlog entry
 
@@ -104,7 +104,7 @@ issue before closing the issue as not planned.
 
 - **Problem:** [What happens today and why it matters.]
 - **Expected outcome:** [What would change, or what question would the investigation answer?]
-- **Issue:** https://github.com/markur4/LTCook/issues/NUMBER
+- **Issue:** https://github.com/markur4/LTCook-classic/issues/NUMBER
 ```
 
 Use one or two plain sentences for each of the first two fields. Put full

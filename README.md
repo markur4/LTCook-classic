@@ -18,6 +18,20 @@ design. Before editing, read "README maintenance" in CONTRIBUTING.md.
 
 
 <!-- ====================================================================== -->
+<!-- == Archive banner -->
+> [!IMPORTANT]
+> **This repository is archived. 🗄️** It holds LTCook Classic: the Paseo chat GUI,
+> agent teams, managed Modes, the bug hunter, and the Codex and Claude support.
+> Nothing here is developed any more. The tag `classic-final` marks the last state.
+>
+> The name LTCook now belongs to a small headless worker at
+> [markur4/LTCook](https://github.com/markur4/LTCook), which is private for now. Its
+> `docs/Parked.md` lists every part kept here, its last state and how to run it. The
+> Design, Plan and Goal methods and the Deliver tools live on in
+> [ltcook-pantry](https://github.com/markur4/ltcook-pantry).
+
+
+<!-- ====================================================================== -->
 <!-- == Header -->
 <div align="center">
 
@@ -35,7 +49,7 @@ design. Before editing, read "README maintenance" in CONTRIBUTING.md.
 
 <!-- --- Badges -->
 
-[![CI](https://github.com/markur4/ltcook/actions/workflows/ci.yml/badge.svg)](https://github.com/markur4/ltcook/actions/workflows/ci.yml)
+[![CI](https://github.com/markur4/LTCook-classic/actions/workflows/ci.yml/badge.svg)](https://github.com/markur4/LTCook-classic/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python 3.13+](https://img.shields.io/badge/python-3.13%2B-blue.svg)](https://www.python.org/downloads/)
 [![Bun](https://img.shields.io/badge/Bun-development-runtime-black)](https://bun.sh/)
@@ -164,7 +178,7 @@ lock. It installs a private managed runtime through AppRC; no adjacent wheel,
 Python installer or shell wrapper is needed.
 
 ```shell
-gh release download vX.Y.Z --repo markur4/LTCook --pattern 'ltcook-setup-linux-x86_64'
+gh release download vX.Y.Z --repo markur4/LTCook-classic --pattern 'ltcook-setup-linux-x86_64'
 chmod +x ltcook-setup-linux-x86_64
 ./ltcook-setup-linux-x86_64 --yes --skip-setup
 ```
@@ -184,8 +198,8 @@ Clone the repository and synchronize its locked environment, then register that
 checkout's `.venv` as the global command:
 
 ```shell
-git clone https://github.com/markur4/LTCook.git
-cd LTCook
+git clone https://github.com/markur4/LTCook-classic.git
+cd LTCook-classic
 just sync
 uv run --locked ltcook app install -e --yes --skip-setup
 ltcook

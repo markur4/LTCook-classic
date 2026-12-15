@@ -1,6 +1,6 @@
 # Model aliases checklist
 
-[Approved plan](PLAN.md) · [Issue #176](https://github.com/markur4/LTCook/issues/176)
+[Approved plan](PLAN.md) · [Issue #176](https://github.com/markur4/LTCook-classic/issues/176)
 
 - [x] T1 · Create the shared Pass checkout from the current committed target and record the issue.
 - [x] T2 · Confirm the locked toolchain, browser prerequisites, and shared contract.
@@ -14,5 +14,5 @@
 - [ ] T10 · Confirm successful integration and remove the eligible Pass checkout.
 
 Capture review, verification, synchronization, and cleanup evidence in the
-[delivery PR](https://github.com/markur4/LTCook/pull/178). Record pending
+[delivery PR](https://github.com/markur4/LTCook-classic/pull/178). Record pending
 GitHub operations here until their outcomes can be confirmed.

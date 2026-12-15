@@ -97,5 +97,5 @@ For implementation planning, use the [shared scope
 checklist](../../../../runtime/resources/modes/scope.md) during Design
 validation. Where supported, **Continue to Plan** opens Planning for the
 registered Design. See [Edit working Mode documents in
-Paseo](https://github.com/markur4/LTCook/blob/main/docs/How-To-User-Guides.md#edit-working-mode-documents-in-paseo)
+Paseo](https://github.com/markur4/LTCook-classic/blob/main/docs/How-To-User-Guides.md#edit-working-mode-documents-in-paseo)
 for the managed editor and review controls.

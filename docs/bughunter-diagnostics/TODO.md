@@ -8,4 +8,4 @@ See the [Pass plan and coverage assessment](PLAN.md).
 - [x] T4 Verify evidence, correlation, sanitization, and lifecycle behavior.
 - [x] T5 Complete independent review on the combined Pass revision.
 
-T6 integration and checkout reconciliation are recorded on [PR #109](https://github.com/markur4/LTCook/pull/109).
+T6 integration and checkout reconciliation are recorded on [PR #109](https://github.com/markur4/LTCook-classic/pull/109).

@@ -14,7 +14,7 @@ from ltcook_dev.packaging import release_assets
 from ltcook_dev.packaging.package_validation import validate_package
 from ltcook_dev.packaging.release_manifest import LINUX_SETUP_SUFFIX, MANIFEST_NAME
 
-REPOSITORY = "markur4/ltcook"
+REPOSITORY = "markur4/ltcook-classic"
 
 
 def _no_links(path: Path) -> None:

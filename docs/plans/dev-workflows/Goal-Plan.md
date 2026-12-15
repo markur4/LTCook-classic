@@ -3,7 +3,7 @@
 - **Status** — Passes 1–3 are integrated. The hosted investigation recommends
   deferring production Output Compression and retaining native handling.
 - **Goal** — Reduce tokens, tool calls, repeated operational reasoning, and recovery effort while preserving native execution authority.
-- **Tracking** — [LTCook issue #168](https://github.com/markur4/LTCook/issues/168).
+- **Tracking** — [LTCook issue #168](https://github.com/markur4/LTCook-classic/issues/168).
 - **Prior investigation** — [Native interception findings](output-interception/Findings.md) and [historical checklist](output-interception/TODO.md).
 - **Delivered Pass** — [Agent-owned development workflows plan](agent-owned/PLAN.md) and [checklist](agent-owned/TODO.md).
 
@@ -33,10 +33,10 @@ this Plan. Any resulting implementation proposal remains separate and requires
 approval. An unfavorable completed evaluation or unsupported integration path
 can support deferral and completion of the Goal.
 
-Preserve [PR #147](https://github.com/markur4/LTCook/pull/147), its
+Preserve [PR #147](https://github.com/markur4/LTCook-classic/pull/147), its
 `codex/run-core` branch, its worktree, and local evaluation work until the user
 decides their disposition. Deliver shipped independently in
-[PR #145](https://github.com/markur4/LTCook/pull/145). The Run pilot found no Run
+[PR #145](https://github.com/markur4/LTCook-classic/pull/145). The Run pilot found no Run
 execution calls in the three matched cases. A CLI helper reduced verbose-case
 tokens by 836 and increased elapsed time by 11.21 seconds. The pilot modeled
 authorization and used one sample per condition.
@@ -156,7 +156,7 @@ the existing Run file-watcher defect are outside this Goal.
 
 | Stage | Status | Acceptance and dependency |
 | --- | --- | --- |
-| Pass 1 — RIED development workflow discovery | Integrated | Delivered bounded discovery, evidenced invocations and leads, warm edits, and reuse guidance in [PR #169](https://github.com/markur4/LTCook/pull/169). See the [archived checklist](discovery/TODO.md). |
+| Pass 1 — RIED development workflow discovery | Integrated | Delivered bounded discovery, evidenced invocations and leads, warm edits, and reuse guidance in [PR #169](https://github.com/markur4/LTCook-classic/pull/169). See the [archived checklist](discovery/TODO.md). |
 | Pass 2 — Development workflow automation skill | Integrated | Canonical skill and live handoff were verified. The one matched sample did not demonstrate net savings. See the [archived checklist](workflow-skill/TODO.md). |
 | Investigation — native output interception | Evidence recorded | Pi context edits project text across resume and compaction while preserving native results. Stock Codex hooks observe limited text and have no successful-output replacement seam. The on-device extractor timed out on five eligible cases. See [findings](output-interception/Findings.md). |
 | Prior production recommendation | Superseded as the next step | The local study favored retaining native defaults. This follow-up adds the hosted comparison before any production recommendation. |
@@ -367,14 +367,14 @@ Output Compression changes are outside this Plan.
 - The user approved execution of the original discovery and skill Passes and
   native interception study. Issue #168 retains that delivery history.
 - The user accepted seven refinements and approved execution of the complete
-  follow-up Plan. Central policies merged in [LTCook #175](https://github.com/markur4/LTCook/pull/175)
+  follow-up Plan. Central policies merged in [LTCook #175](https://github.com/markur4/LTCook-classic/pull/175)
   as `a2bb32527f22c7ad4f64e9ec974d8b1e4f143b2e`. See the [Pass 1 checklist](central-policy/TODO.md).
   The normal CLI passed the packaged no-op on hosted GPT-6 Luna high while Ollama
   was unavailable. The shared estimator and Turn Speed changes passed local
   checks. The user's existing local document move was preserved. The merged Pass
   checkout remains eligible for the repository helper once local main can sync.
 - Pass 2 merged through [dotfiles #24](https://github.com/markur4/dotfiles/pull/24)
-  and [LTCook #177](https://github.com/markur4/LTCook/pull/177). Both native
+  and [LTCook #177](https://github.com/markur4/LTCook-classic/pull/177). Both native
   catalogues showed the replacement exactly once. RIED distinguishes literal
   script invocations from documentation leads without assigning authority.
   See the [Pass 2 checklist](agent-owned/TODO.md).
@@ -391,20 +391,20 @@ Output Compression changes are outside this Plan.
   bypass and original retrieval with its native tool gate. The managed Core
   path remains unqualified for those controls. Stock Codex remains unsupported.
   No production implementation or upstream patch is justified by this Goal.
-  The [investigation PR](https://github.com/markur4/LTCook/pull/180) retains
+  The [investigation PR](https://github.com/markur4/LTCook-classic/pull/180) retains
   exact verification, review and integration evidence.
 - Pass 1 started from LTCook `main` at
   `796061a08aa5e38206a9d1ca65244e1c362e0c2c`. Its branch is
   `codex/dev-workflow-discovery`.
 - The Pass checkout has its locked environment. The static provider, RIED entry
   point, guidance and regression fixtures are in place in
-  [merged PR #169](https://github.com/markur4/LTCook/pull/169).
+  [merged PR #169](https://github.com/markur4/LTCook-classic/pull/169).
 - Pass 1 implementation `e701d787a618e7e9b45bfae3edc4ac36fa31377f` passed
   `just check`, `just test` (760 Bun, two optional skips, 309 Python),
   the offline Paseo Pi and Codex fixture, and the workflow tool-selection
   case. Combined review accepted the corrected preview sampling and Make,
   Just and CI evidence handling. The [archived checklist](discovery/TODO.md) and
-  [PR #169](https://github.com/markur4/LTCook/pull/169) carry the evidence.
+  [PR #169](https://github.com/markur4/LTCook-classic/pull/169) carry the evidence.
 - Pass 1 merged as `15de4c381369911d2fe5a30427abbe70674fe020`. The two
   parents, merged tree, local target and cleanup were verified.
 - Pass 2 used one checkout for the canonical [dotfiles skill](https://github.com/markur4/dotfiles/issues/21)
@@ -416,13 +416,13 @@ Output Compression changes are outside this Plan.
   A fresh Pi session found it through RIED and ran the exact script. Both
   comparison arms passed. Reuse used five tool calls, as did the baseline,
   and added 896 total tokens and 4.65 s in one sample. The sample demonstrates
-  the handoff and leaves productivity savings unproven. [PR #170](https://github.com/markur4/LTCook/pull/170)
+  the handoff and leaves productivity savings unproven. [PR #170](https://github.com/markur4/LTCook-classic/pull/170)
   merged as `4fa700d3d54e160c8427cafd58827768ef569a79`. Both Pass checkouts
   and their merged branches were cleaned up.
 - PR #147 remained draft on `7a1dd634237837cecde20d2db8e268b250d65e69`
   when checked. Its two local evaluation edits are preserved.
 - The prior investigation was merged as `7304203144a41d5d2e707dfb5cd9c2836f79815c`
-  in [PR #171](https://github.com/markur4/LTCook/pull/171). It used disposable
+  in [PR #171](https://github.com/markur4/LTCook-classic/pull/171). It used disposable
   local provider fixtures, synthetic recorded text, and the configured local
   model. There is no production wiring, upstream patch or further Run work.
 - Stock Pi's `turn_end` context edit passed across ordinary provider calls,

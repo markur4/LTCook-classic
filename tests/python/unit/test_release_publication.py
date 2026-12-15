@@ -12,7 +12,7 @@ from test_release_manifest import COMMIT, VERSION, _release_inputs
 from ltcook_dev.packaging import release_assets
 from ltcook_dev.packaging.release_stage import stage_release
 
-REPOSITORY = "markur4/LTCook"
+REPOSITORY = "markur4/LTCook-classic"
 TAG = f"v{VERSION}"
 TAG_OBJECT = "f" * 40
 

@@ -171,7 +171,7 @@ and unavailable output. A pilot should inspect reuse of that data boundary
 before adding an agent interface. Native temporary-file or transcript access
 must follow existing authorization. Reuse bounded line selection such as
 `normalize`, `compilePattern`, `selectLines` and paging in [Run #147's
-`run-logs.ts`](https://github.com/markur4/LTCook/blob/7a1dd634237837cecde20d2db8e268b250d65e69/runtime/src/operations/run-logs.ts)
+`run-logs.ts`](https://github.com/markur4/LTCook-classic/blob/7a1dd634237837cecde20d2db8e268b250d65e69/runtime/src/operations/run-logs.ts)
 where it fits the storage source. The draft's separate immutable capture store,
 supervision and slot reservations are unnecessary for this pilot. Raw retained
 content, any redacted extractor input and bounded retrieval remain distinct.

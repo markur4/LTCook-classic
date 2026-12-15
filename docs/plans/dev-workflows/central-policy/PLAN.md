@@ -1,8 +1,8 @@
 # Pass 1 Plan — Central LTCook policies
 
-- **Status** — Merged in [LTCook #175](https://github.com/markur4/LTCook/pull/175).
+- **Status** — Merged in [LTCook #175](https://github.com/markur4/LTCook-classic/pull/175).
 - **Goal** — [Agent-owned development workflows and Output Compression](../Goal-Plan.md).
-- **Tracking** — [LTCook #168](https://github.com/markur4/LTCook/issues/168) and [checklist](TODO.md).
+- **Tracking** — [LTCook #168](https://github.com/markur4/LTCook-classic/issues/168) and [checklist](TODO.md).
 - **Checkout** — `codex/central-evaluation-policy` from `092e54364fff5aa1e99614eba312c116af40f53b`.
 
 ## Tasks and acceptance

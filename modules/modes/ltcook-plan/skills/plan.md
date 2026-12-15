@@ -92,7 +92,7 @@ Record the branch, checkout, commit boundaries, integration target, PR and
 merge route, and who performs the work. Resolve foreseeable authentication or
 signing prerequisites. Include migrations, rollback, cleanup and release or
 deployment only where relevant. See LTCook's [Development
-guide](https://github.com/markur4/LTCook/blob/main/docs/Development.md) for its
+guide](https://github.com/markur4/LTCook-classic/blob/main/docs/Development.md) for its
 verification and delivery policies.
 
 ## Draft and present the Plan
@@ -112,5 +112,5 @@ change before approval. Preserve the approved revision, track delivery in the
 active checklist, and use the accepted scope to advance eligible work.
 
 See [Plan work and answer
-decisions](https://github.com/markur4/LTCook/blob/main/docs/How-To-User-Guides.md#plan-work-and-answer-decisions)
+decisions](https://github.com/markur4/LTCook-classic/blob/main/docs/How-To-User-Guides.md#plan-work-and-answer-decisions)
 for managed presentation and approval.

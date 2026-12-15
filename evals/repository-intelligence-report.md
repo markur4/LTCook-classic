@@ -13,7 +13,7 @@
 At the time of this evaluation, the Paseo hook provided no effective Codex read
 scope. LTCook withheld Search and Locate from ordinary Codex sessions using
 that hook and kept the Pi grant. The isolated Codex evaluator granted its own
-disposable fixture. The [workspace tools follow-up](https://github.com/markur4/LTCook/commit/f3bd72c66bf58edf286569f963dfa8696edaeeef)
+disposable fixture. The [workspace tools follow-up](https://github.com/markur4/LTCook-classic/commit/f3bd72c66bf58edf286569f963dfa8696edaeeef)
 restored repository tool access through the host grant.
 
 The retrieval runner now exits unsuccessfully on invalid evidence even if

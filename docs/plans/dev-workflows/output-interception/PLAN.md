@@ -2,7 +2,7 @@
 
 - **Goal** — Determine which native command paths can reduce model input while preserving execution and retrieval. Compare the smallest viable alternatives.
 - **Status** — User-approved investigation. Production implementation awaits a decision.
-- **Tracking** — [Goal plan](../Goal-Plan.md), [checklist](TODO.md), and [LTCook #168](https://github.com/markur4/LTCook/issues/168).
+- **Tracking** — [Goal plan](../Goal-Plan.md), [checklist](TODO.md), and [LTCook #168](https://github.com/markur4/LTCook-classic/issues/168).
 - **Snapshot** — `codex/output-interception-investigation` from `4fa700d3d54e160c8427cafd58827768ef569a79`.
 
 ## Experiments
@@ -37,4 +37,4 @@ effective model and establish that the serving process actually ran it on-device
 before use. Keep the fixture offline when local execution cannot be established.
 
 All repository changes in this branch are investigation evidence. Preserve
-[Run PR #147](https://github.com/markur4/LTCook/pull/147) and its existing work.
+[Run PR #147](https://github.com/markur4/LTCook-classic/pull/147) and its existing work.

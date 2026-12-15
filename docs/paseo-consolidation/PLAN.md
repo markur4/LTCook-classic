@@ -59,16 +59,16 @@ to the approved workflow. [Paseo release notes](https://github.com/getpaseo/pase
 
 | Further candidate | Disposition |
 | --- | --- |
-| Policy-aware native composer | **Defer.** Reuse the Activity policy endpoint through a native composer contract. Confirm what older clients show for managed actions. [Issue #125](https://github.com/markur4/LTCook/issues/125) |
-| Directory-preserving native workspace archive | **Defer.** Qualify an explicit preservation request keyed by the native workspace and guarded by the existing archive lock. [Issue #126](https://github.com/markur4/LTCook/issues/126) |
-| Checkout-aware native Changes | **Defer** complete patch retirement. The accepted count discrepancy comes first. Its feasibility and retirement criteria are in the existing issue. [Issue #101](https://github.com/markur4/LTCook/issues/101) |
-| Exact timeline reveal | **Defer.** Generalize the existing exact reveal implementation into a supported client API with explicit success. [Issue #127](https://github.com/markur4/LTCook/issues/127) |
-| Workspace activity patch | **Retain.** Agent activity and panel subscriptions do not prove genuine human interaction with the selected Paseo workspace. Keep the visibility problem in its existing separate issue. [Issue #103](https://github.com/markur4/LTCook/issues/103) |
+| Policy-aware native composer | **Defer.** Reuse the Activity policy endpoint through a native composer contract. Confirm what older clients show for managed actions. [Issue #125](https://github.com/markur4/LTCook-classic/issues/125) |
+| Directory-preserving native workspace archive | **Defer.** Qualify an explicit preservation request keyed by the native workspace and guarded by the existing archive lock. [Issue #126](https://github.com/markur4/LTCook-classic/issues/126) |
+| Checkout-aware native Changes | **Defer** complete patch retirement. The accepted count discrepancy comes first. Its feasibility and retirement criteria are in the existing issue. [Issue #101](https://github.com/markur4/LTCook-classic/issues/101) |
+| Exact timeline reveal | **Defer.** Generalize the existing exact reveal implementation into a supported client API with explicit success. [Issue #127](https://github.com/markur4/LTCook-classic/issues/127) |
+| Workspace activity patch | **Retain.** Agent activity and panel subscriptions do not prove genuine human interaction with the selected Paseo workspace. Keep the visibility problem in its existing separate issue. [Issue #103](https://github.com/markur4/LTCook-classic/issues/103) |
 | Native workspace and agent naming | **Retain.** Require equivalent first-user-prompt selection, opt-out, manual title ownership, and obsolete proposal rejection before delegating more naming decisions. Review the exact interfaces during pin qualification. |
 | Idle-restart loader | **Retain.** Require a reliable, blocking reservation across new turns, jobs and permission admission, and positive shutdown evidence. The package and loader checks belong to pin qualification. |
-| Paseo version upgrade | **Defer.** Select an immutable release and platform scope before changing the pin. [Issue #128](https://github.com/markur4/LTCook/issues/128) |
+| Paseo version upgrade | **Defer.** Select an immutable release and platform scope before changing the pin. [Issue #128](https://github.com/markur4/LTCook-classic/issues/128) |
 | Native worktree provisioning | **Retain.** Workspace creation and worktree hooks can supply primitives. Verify exact start revision, path ownership, review integration, release, and failure recovery before delegating the established workflow. |
-| Production native tools and skills | **Retain the current defaults.** The model-free audit verified tool controls and found two possible conflicts. Hosted inference failed before observable behavior in all three arms. Preserve diagnostic improvements as a separate follow-up before requesting a new matched run. [Issue #129](https://github.com/markur4/LTCook/issues/129) |
+| Production native tools and skills | **Retain the current defaults.** The model-free audit verified tool controls and found two possible conflicts. Hosted inference failed before observable behavior in all three arms. Preserve diagnostic improvements as a separate follow-up before requesting a new matched run. [Issue #129](https://github.com/markur4/LTCook-classic/issues/129) |
 
 ## Maintenance, sequencing, and rollback
 

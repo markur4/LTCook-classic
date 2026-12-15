@@ -2,7 +2,7 @@
 
 - **Status** — Approved and in execution.
 - **Goal** — [Agent-owned development workflows and Output Compression](../Goal-Plan.md).
-- **Tracking** — [LTCook #168](https://github.com/markur4/LTCook/issues/168), [dotfiles #23](https://github.com/markur4/dotfiles/issues/23) and [checklist](TODO.md).
+- **Tracking** — [LTCook #168](https://github.com/markur4/LTCook-classic/issues/168), [dotfiles #23](https://github.com/markur4/dotfiles/issues/23) and [checklist](TODO.md).
 - **Checkouts** — `codex/agent-owned-dev-workflows` in each repository. LTCook base `a2bb32527f22c7ad4f64e9ec974d8b1e4f143b2e`. Dotfiles base `7fe73773d55e8480cbb959806856f35646af4f29`.
 
 | Task | Owner | Acceptance |

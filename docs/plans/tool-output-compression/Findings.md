@@ -21,9 +21,9 @@ reference.
 
 | Path | Result and supporting evidence |
 | --- | --- |
-| Managed Pi Bash | Native approvals and results, parallel invocation bypass, cache hit, fresh retrieval reference and exact historical Activity. [PR #184](https://github.com/markur4/LTCook/pull/184) |
-| Managed Pi native `.log` and MCP | Whole diagnostic log and real direct MCP text projected. Explicit ranges, structured MCP, constrained input schemas and nested calls retained native behavior. [PR #185](https://github.com/markur4/LTCook/pull/185) |
-| Pinned Codex completed shell | Synthetic stock and patched witnesses verified native approval, original retention, distinct projection, bypass, fallback, resume and compaction input. The custom binary route was retired and Codex keeps native output. [Codex qualification](Codex.md) · [PR #186](https://github.com/markur4/LTCook/pull/186) |
+| Managed Pi Bash | Native approvals and results, parallel invocation bypass, cache hit, fresh retrieval reference and exact historical Activity. [PR #184](https://github.com/markur4/LTCook-classic/pull/184) |
+| Managed Pi native `.log` and MCP | Whole diagnostic log and real direct MCP text projected. Explicit ranges, structured MCP, constrained input schemas and nested calls retained native behavior. [PR #185](https://github.com/markur4/LTCook-classic/pull/185) |
+| Pinned Codex completed shell | Synthetic stock and patched witnesses verified native approval, original retention, distinct projection, bypass, fallback, resume and compaction input. The custom binary route was retired and Codex keeps native output. [Codex qualification](Codex.md) · [PR #186](https://github.com/markur4/LTCook-classic/pull/186) |
 | Search and Locate | Existing native result handling remains authoritative. Previous Locate extraction added consumption without demonstrated quality improvement. [Recorded investigation](../dev-workflows/hosted-output-compression/Findings.md) |
 
 ## Matched Pi context evaluation

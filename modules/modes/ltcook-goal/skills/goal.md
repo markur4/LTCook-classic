@@ -45,4 +45,4 @@ Where the installed harness lacks native management, follow the same preparation
 and authorization rules with the supported Plan, checklist, and user controls.
 Use the runtime's existing continuation mechanism when available.
 
-See [Pursue an approved Goal](https://github.com/markur4/LTCook/blob/main/docs/How-To-User-Guides.md#pursue-an-approved-goal) for the managed commands and controls.
+See [Pursue an approved Goal](https://github.com/markur4/LTCook-classic/blob/main/docs/How-To-User-Guides.md#pursue-an-approved-goal) for the managed commands and controls.

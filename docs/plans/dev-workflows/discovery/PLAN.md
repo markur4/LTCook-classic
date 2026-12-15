@@ -1,8 +1,8 @@
 # Pass 1 Plan — RIED development workflow discovery
 
-- **Status** — Delivered on LTCook `main` in [PR #169](https://github.com/markur4/LTCook/pull/169).
+- **Status** — Delivered on LTCook `main` in [PR #169](https://github.com/markur4/LTCook-classic/pull/169).
 - **Goal** — [Token-efficient development workflows and Output Compression](../Goal-Plan.md).
-- **Tracking** — [Issue #168](https://github.com/markur4/LTCook/issues/168).
+- **Tracking** — [Issue #168](https://github.com/markur4/LTCook-classic/issues/168).
 - **Checklist** — [TODO.md](TODO.md).
 
 ## Outcome and scope

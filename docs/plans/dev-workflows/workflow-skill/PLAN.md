@@ -1,8 +1,8 @@
 # Pass 2 Plan — Development workflow automation skill
 
-- **Status** — Integrated in [LTCook #170](https://github.com/markur4/LTCook/pull/170) and [dotfiles #22](https://github.com/markur4/dotfiles/pull/22).
+- **Status** — Integrated in [LTCook #170](https://github.com/markur4/LTCook-classic/pull/170) and [dotfiles #22](https://github.com/markur4/dotfiles/pull/22).
 - **Goal** — [Goal plan](../Goal-Plan.md).
-- **Tracking** — [LTCook issue #168](https://github.com/markur4/LTCook/issues/168)
+- **Tracking** — [LTCook issue #168](https://github.com/markur4/LTCook-classic/issues/168)
   and [dotfiles issue #21](https://github.com/markur4/dotfiles/issues/21).
 - **Checklist** — [TODO.md](TODO.md).
 
@@ -25,7 +25,7 @@ defer all Output Compression work until after this Pass.
 ```text
 markur4/dotfiles/
 └── home/dot_agents/skills/dev-workflows/SKILL.md  [+42 −0] Add the shared workflow skill.
-markur4/LTCook/
+markur4/LTCook-classic/
 ├── docs/dev-workflows/
 │   ├── Goal-Plan.md                             [+12 −8] Record Pass 1 and active Pass 2.
 │   ├── PLAN.md                                  [+76 −0] Record the skill Pass.

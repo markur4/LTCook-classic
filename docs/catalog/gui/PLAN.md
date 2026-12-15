@@ -2,7 +2,7 @@
 
 **Status:** Approved with the three-Pass Catalog Goal on December 1, 2026.
 
-[Goal](../Goal-Catalog.md) · [Goal plan](../Goal-Plan-Catalog.md) · [Execution checklist](TODO.md) · [Issue #159](https://github.com/markur4/LTCook/issues/159)
+[Goal](../Goal-Catalog.md) · [Goal plan](../Goal-Plan-Catalog.md) · [Execution checklist](TODO.md) · [Issue #159](https://github.com/markur4/LTCook-classic/issues/159)
 
 ## Outcome
 

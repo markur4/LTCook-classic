@@ -240,4 +240,4 @@ Both runs used fixture
 and the same selected models and generation limits. Candidate source
 fingerprint `6bcb6a558798dbff8c694e8132a0373bf7c1c452b11f0c562eb16159aab13c6e`.
 The result qualifies this AppRC-selected Spark profile.
-[Issue #104](https://github.com/markur4/LTCook/issues/104)
+[Issue #104](https://github.com/markur4/LTCook-classic/issues/104)

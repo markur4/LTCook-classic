@@ -18,7 +18,7 @@ agent-owned category. The Python example declares no dependencies.
 The combined review accepted both exact trees. Buildben merged as
 `7cebf0af90ababf0eac82fb7ecb10530d6f2855f` and closed issue #12. Local
 Buildben main is synced and its Pass worktree and branch were removed.
-[LTCook #179](https://github.com/markur4/LTCook/pull/179) passed `just check`
+[LTCook #179](https://github.com/markur4/LTCook-classic/pull/179) passed `just check`
 and `just test` (772 Bun, two optional skips, 310 Python) and merged as
 `7416d18699f53a413ea07934ee505e88b08fa6d4`. Its local checkout is retained
 while the separate local documentation move is pending.

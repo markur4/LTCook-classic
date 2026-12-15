@@ -1,6 +1,6 @@
 # Pass 2 execution checklist
 
-[Approved Plan](PLAN.md) · [Issue #159](https://github.com/markur4/LTCook/issues/159)
+[Approved Plan](PLAN.md) · [Issue #159](https://github.com/markur4/LTCook-classic/issues/159)
 
 - [x] Verify Pass 1 integration and prepare the shared checkout.
 - [x] Populate authoritative scope choices.
@@ -11,4 +11,4 @@
 - [x] Publish the draft PR and record the combined review.
 - [x] Merge to main and release the worktree and branch.
 
-[Reviewed, verified and merged in PR #165](https://github.com/markur4/LTCook/pull/165).
+[Reviewed, verified and merged in PR #165](https://github.com/markur4/LTCook-classic/pull/165).
