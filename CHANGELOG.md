@@ -599,8 +599,8 @@ All notable changes to `ltcook` will be documented in this file.
 ### 🗑️ Deprecated
 
 - This repository is archived as `markur4/LTCook-classic` and is no longer
-  developed. Its links and its release target name the new address, so that they
-  do not reach the new application that takes over the name LTCook.
+  developed. Links and the release target name that address, because the name
+  LTCook goes to a new application.
 
 <br>
 

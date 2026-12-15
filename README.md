@@ -25,7 +25,7 @@ design. Before editing, read "README maintenance" in CONTRIBUTING.md.
 > Nothing here is developed any more. The tag `classic-final` marks the last state.
 >
 > The name LTCook now belongs to a small headless worker at
-> [markur4/LTCook](https://github.com/markur4/LTCook), which is private for now. Its
+> [markur4/LTCook](https://github.com/markur4/LTCook), which may be private. Its
 > `docs/Parked.md` lists every part kept here, its last state and how to run it. The
 > Design, Plan and Goal methods and the Deliver tools live on in
 > [ltcook-pantry](https://github.com/markur4/ltcook-pantry).
