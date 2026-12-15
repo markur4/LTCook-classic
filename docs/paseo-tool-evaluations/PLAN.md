@@ -12,7 +12,7 @@ the model-free Instruction Audit verifies the controls.
 - Start from integrated Pass 1. Preserve the production tools and skill
   settings and use the installed Paseo 0.16.0-beta.2 pin.
 - Fix the two host skill fixture failures in
-  [issue #102](https://github.com/markur4/LTCook/issues/102). Preserve native
+  [issue #102](https://github.com/markur4/LTCook-classic/issues/102). Preserve native
   deduplication, explicit shared roots, and different-owner conflicts.
 - Reuse the authenticated Agent Evals service, sandboxed native Pi worker,
   persisted run history, Diagnostics, and CLI. Do not change production

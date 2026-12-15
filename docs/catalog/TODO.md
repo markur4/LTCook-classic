@@ -1,6 +1,6 @@
 # Pass 1 execution checklist
 
-[Approved Plan](PLAN.md) · [Issue #159](https://github.com/markur4/LTCook/issues/159) · [Merged PR #163](https://github.com/markur4/LTCook/pull/163)
+[Approved Plan](PLAN.md) · [Issue #159](https://github.com/markur4/LTCook-classic/issues/159) · [Merged PR #163](https://github.com/markur4/LTCook-classic/pull/163)
 
 - [x] Record user approval for the Catalog Goal and Pass 1.
 - [x] Check the immutable base against `origin/main` and prepare the shared checkout.

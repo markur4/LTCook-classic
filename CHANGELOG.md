@@ -36,12 +36,12 @@ All notable changes to `ltcook` will be documented in this file.
 - Managed Pi offers the packaged browser in Full Access Chat, so an agent can
   open a local app, click, type and take screenshots. Read-only Modes and
   Passes don't offer it. A browser that fails to load shows a warning.
-  [#253](https://github.com/markur4/LTCook/issues/253)
+  [#253](https://github.com/markur4/LTCook-classic/issues/253)
 
 - Managed Pi runs Bash in read-only Modes such as Design and Plan. Commands see
   the checkout and its Git metadata read-only, so pipelines and `git diff`,
   `git log` or `git show` work while writes fail. Requires Linux Bubblewrap.
-  [#242](https://github.com/markur4/LTCook/issues/242)
+  [#242](https://github.com/markur4/LTCook-classic/issues/242)
 
 - Ship LTCook's Design, Plan, and Goal methods for managed and standalone use.
   Design and Plan share one scope checklist, including during Goal preparation.
@@ -60,7 +60,7 @@ All notable changes to `ltcook` will be documented in this file.
   the active Mode supplies guidance to admitted Pi and Codex turns.
 
 - Offer Inspect in managed Pi when the current checkout allows file reads and
-  Inspect is enabled. [#248](https://github.com/markur4/LTCook/issues/248)
+  Inspect is enabled. [#248](https://github.com/markur4/LTCook-classic/issues/248)
 
 - Migrate coordination databases from schema 4 to schema 5 on runtime startup,
   preserving existing records and rejecting invalid migrations transactionally.
@@ -76,26 +76,26 @@ All notable changes to `ltcook` will be documented in this file.
 - Offer qualified Teams when creating new managed Codex conversations. Default
   and Default Minimal contribute Leader instructions alongside native Codex
   resources. Drafts show which Team resources stock Codex cannot apply.
-  [#215](https://github.com/markur4/LTCook/issues/215)
+  [#215](https://github.com/markur4/LTCook-classic/issues/215)
 
 - Switch the Team of a managed Pi Session in Activity. LTCook waits for native
   work to settle, verifies the same conversation after reload, and archives
   outgoing members with their transcripts available in Team details.
-  [#215](https://github.com/markur4/LTCook/issues/215)
+  [#215](https://github.com/markur4/LTCook-classic/issues/215)
 
 - Preserve staged and working files when retiring an idle linked checkout.
   Deliver abandonment and the native `ltcook worktree-retire` command share a
   verified recovery archive and report removal separately.
-  [#229](https://github.com/markur4/LTCook/issues/229)
+  [#229](https://github.com/markur4/LTCook-classic/issues/229)
 
 - Open registered working Mode documents in Paseo’s native editor. Core protects
   saves with revision and writer checks, tracks changes since review, and delivers
   pending user edits on the next applicable managed request.
-  [#202](https://github.com/markur4/LTCook/issues/202)
+  [#202](https://github.com/markur4/LTCook-classic/issues/202)
 
 - The managed Codex Mode menu shows confirmed approval, reviewer, sandbox,
   and profile details alongside the separately labelled last turn request.
-  [#94](https://github.com/markur4/LTCook/issues/94)
+  [#94](https://github.com/markur4/LTCook-classic/issues/94)
 
 - New Pi and Codex conversations start in managed Chat with Full Access for a
   verified writable leader. Pi supports No Team and installed Teams. The
@@ -166,11 +166,11 @@ All notable changes to `ltcook` will be documented in this file.
 - **Breaking:** 💥 Call `ltcook_explore_file` in place of `ltcook_inspect`.
   The explorer adds Markdown heading outlines with line ranges and bounded
   section reads. Agents with a workspace file-read grant can also explore
-  JSON, TOML, YAML, XML, and CSV. The AppRC opt-out still applies. [#148](https://github.com/markur4/LTCook/issues/148)
+  JSON, TOML, YAML, XML, and CSV. The AppRC opt-out still applies. [#148](https://github.com/markur4/LTCook-classic/issues/148)
 - Deliver is available by default in eligible managed Pi and Codex Sessions.
   It creates draft PRs in authorized preparation, publishes indexed workflow
   documents and lifecycle labels, and reconciles merges and cleanup under the
-  approved Task graph. [#144](https://github.com/markur4/LTCook/issues/144)
+  approved Task graph. [#144](https://github.com/markur4/LTCook-classic/issues/144)
 - RIED's host inventory reports whether `jq` and `yq` are available on the
   session's `PATH`.
 - Agent Evals compares the tools and instructions visible to isolated Paseo
@@ -200,7 +200,7 @@ All notable changes to `ltcook` will be documented in this file.
   `filter.includePaths` globs and ranked Search's `pattern` with
   `filter.includeRegex`. Query Repo exposes path, literal, and regex rules.
   Search still supports independent `mode: "regex"`.
-  [#110](https://github.com/markur4/LTCook/issues/110)
+  [#110](https://github.com/markur4/LTCook-classic/issues/110)
 
 - Repository indexing reports correlated failures, retries, and a stalled refresh
   in the runtime diagnostics. Startup failures before the owner process launches
@@ -428,7 +428,7 @@ All notable changes to `ltcook` will be documented in this file.
   `ltcook-design`, `ltcook-plan`, and `ltcook-goal`. Update scripts that read
   the Mode from a response. Existing saved sessions and CLI selection arguments
   using `chat`, `design`, `plan`, or `goal` are accepted. Paseo lists installed
-  Modes from the repository-owned catalog. [PR #265](https://github.com/markur4/LTCook/pull/265)
+  Modes from the repository-owned catalog. [PR #265](https://github.com/markur4/LTCook-classic/pull/265)
 
 - Prepare local LLM weights on first use. Setup and repair no longer pull
   Bonsai or build the derived 65,536-token eval model.
@@ -598,6 +598,10 @@ All notable changes to `ltcook` will be documented in this file.
 
 ### 🗑️ Deprecated
 
+- This repository is archived as `markur4/LTCook-classic` and is no longer
+  developed. Links and the release target name that address, because the name
+  LTCook goes to a new application.
+
 <br>
 
 ### 🔥 Removed
@@ -623,7 +627,7 @@ All notable changes to `ltcook` will be documented in this file.
   Tracker inference settings, and the Hosted Decision Tracker Agent Evals.
   The runtime leaves existing notebook databases on disk and ignores them.
   Use **Copy all notes** in a Tracker-enabled build to export notes before
-  upgrading. [#131](https://github.com/markur4/LTCook/issues/131)
+  upgrading. [#131](https://github.com/markur4/LTCook-classic/issues/131)
 
 <br>
 
@@ -634,7 +638,7 @@ All notable changes to `ltcook` will be documented in this file.
   guidance.
 - Report the accepted 1–20 limit in repository search and its validation error.
 - Build the model contracts before running the Inspect worker in quick tests.
-  [#219](https://github.com/markur4/LTCook/issues/219)
+  [#219](https://github.com/markur4/LTCook-classic/issues/219)
 
 - Use one compact Mode selector by the chat input, open Design as a working
   tab, and answer questions and review exact Plan approvals in the conversation.
@@ -648,18 +652,18 @@ All notable changes to `ltcook` will be documented in this file.
 
 - A Goal must pause and settle managed writers before its working documents
   become editable. Bundled Paseo saves the open drafts before resuming the Goal.
-  [#202](https://github.com/markur4/LTCook/issues/202)
+  [#202](https://github.com/markur4/LTCook-classic/issues/202)
 
 - Focused summaries reinforce the requested exclusions after long source text
   and account for the complete prompt in the input allowance.
-  [#104](https://github.com/markur4/LTCook/issues/104)
+  [#104](https://github.com/markur4/LTCook-classic/issues/104)
 
 - Managed Plans distinguish abandonment from completion. Required repository
   delivery needs accepted integration and cleanup evidence.
 
 - Uninstall blocks new runtime starts and waits for the recorded runtime
   process to exit before removing managed data.
-  [#105](https://github.com/markur4/LTCook/issues/105)
+  [#105](https://github.com/markur4/LTCook-classic/issues/105)
 
 - Managed Codex offers scoped RIED and Inspect on the current checkout when
   their grants are available. Catalog identifies workspace MCP adapter offers
@@ -682,7 +686,7 @@ All notable changes to `ltcook` will be documented in this file.
 
 - Instruction Audit appears under Activity → Services and uses the current
   Paseo workspace. The card starts collapsed.
-  [#150](https://github.com/markur4/LTCook/issues/150), [#160](https://github.com/markur4/LTCook/issues/160)
+  [#150](https://github.com/markur4/LTCook-classic/issues/150), [#160](https://github.com/markur4/LTCook-classic/issues/160)
 
 - **Follow Worktree** tracks the focused agent's checkout through managed Pass
   preparation, reconnects, and runtime restarts. The chat diff count uses the

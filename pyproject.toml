@@ -19,7 +19,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/markur4/LTCook.git"
+Repository = "https://github.com/markur4/LTCook-classic.git"
 
 [dependency-groups]
 dev = [

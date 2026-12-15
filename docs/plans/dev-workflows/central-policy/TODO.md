@@ -2,7 +2,7 @@
 
 See the [Pass plan](PLAN.md) and [Goal plan](../Goal-Plan.md).
 
-- [x] P1.0 — Prepare the shared checkout and publish the [draft PR](https://github.com/markur4/LTCook/pull/175).
+- [x] P1.0 — Prepare the shared checkout and publish the [draft PR](https://github.com/markur4/LTCook-classic/pull/175).
 - [x] P1.1 — Route routine `ltcook eval run` cases to authorized hosted inference when needed.
 - [x] P1.2 — Apply the shared Unicode code-point token estimate to non-Turn Speed consumers.
 - [x] P1.3 — Remove Turn Speed ratios and preserve measured usage.

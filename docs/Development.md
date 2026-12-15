@@ -149,10 +149,10 @@ The restored scaffold recipes remain available alongside LTCook's runtime module
 
 ### Dependency upgrade checklist
 
-Before selecting a dependency upgrade, review the [Waiting on upstream](https://github.com/markur4/LTCook/issues?q=is%3Aissue%20is%3Aopen%20label%3Awaiting-on-upstream)
+Before selecting a dependency upgrade, review the [Waiting on upstream](https://github.com/markur4/LTCook-classic/issues?q=is%3Aissue%20is%3Aopen%20label%3Awaiting-on-upstream)
 view and the corresponding checklist entries. Record the candidate revision,
 what became possible, and what still blocks progress. Coordinate Paseo
-qualification in [#128](https://github.com/markur4/LTCook/issues/128).
+qualification in [#128](https://github.com/markur4/LTCook-classic/issues/128).
 
 <a id="paseo-directory-preserving-archive"></a>
 
@@ -162,7 +162,7 @@ qualification in [#128](https://github.com/markur4/LTCook/issues/128).
 - **Expected outcome:** A supported typed action archives workspace records, retains the directory, and returns preservation evidence.
 - **Evidence:** The [pinned archive service](https://github.com/getpaseo/paseo/blob/23bae61535542a45ade7196a7b3c152705f16de3/packages/server/src/server/workspace-archive-service.ts) and the [LTCook preserving route](../paseo-patches/idle-restart/gate.mjs) explain the current split. Keep dirty, untracked, shared, nested, and active checkouts safe. Preserve fail-closed behavior on busy or uncertain outcomes.
 - **Reopen when:** A selected pin offers an equivalent typed route, or preserving archives break during a rebase.
-- **Tracking issue:** https://github.com/markur4/LTCook/issues/126
+- **Tracking issue:** https://github.com/markur4/LTCook-classic/issues/126
 - **Last checked:** 2026-12-04, pinned 0.16.0-beta.2. LTCook supplies the preserving route. Compare its guarantees on the next candidate.
 
 <a id="paseo-exact-timeline-reveal"></a>
@@ -173,7 +173,7 @@ qualification in [#128](https://github.com/markur4/LTCook/issues/128).
 - **Expected outcome:** A supported client action reveals and confirms the exact event in historical and folded content, and reports a stale or invalid target.
 - **Evidence:** The [v0.18.2 client contract](https://github.com/getpaseo/paseo/blob/7762ce06398a365a31befd507da9319d0175b6b6/packages/plugin/src/client/contracts.ts) was compared with the [local patch](../paseo-patches/timeline-navigation.patch). The patch supplies exact reveal on web.
 - **Reopen when:** A selected pin supplies equivalent support, an additional supported client needs exact reveal, or rebasing the patch becomes materially costly.
-- **Tracking issue:** https://github.com/markur4/LTCook/issues/127
+- **Tracking issue:** https://github.com/markur4/LTCook-classic/issues/127
 - **Last checked:** 2026-12-04, pinned 0.16.0-beta.2 and audited v0.18.2 contract. Recheck the selected upgrade candidate.
 
 Project registration is optional. `uv run ltcook workspace add ltcook . --yes`

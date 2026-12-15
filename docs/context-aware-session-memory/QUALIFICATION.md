@@ -2,7 +2,7 @@
 
 This is historical evidence for continuous Session Memory. The evaluation
 commands refer to the code and fixtures at
-[the final Session Memory revision](https://github.com/markur4/LTCook/tree/b500ce32c8d2e3291aced42d2651fd5459fc1b29).
+[the final Session Memory revision](https://github.com/markur4/LTCook-classic/tree/b500ce32c8d2e3291aced42d2651fd5459fc1b29).
 The current verification guide covers
 [conversation evidence](../Development.md#conversation-evidence-verification).
 

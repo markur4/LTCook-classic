@@ -2,7 +2,7 @@
 
 ## Outcome and scope
 
-See [issue #153](https://github.com/markur4/LTCook/issues/153).
+See [issue #153](https://github.com/markur4/LTCook-classic/issues/153).
 
 Cover each LTCook-owned agent-facing tool in a checkout-only Behavior
 Evaluation. Keep installed Agent Evals interfaces compatible. Record the

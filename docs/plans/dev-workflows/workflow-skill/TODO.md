@@ -1,7 +1,7 @@
 # Completed checklist — Development workflow automation skill
 
 See the [Pass plan](PLAN.md), [Goal plan](../Goal-Plan.md),
-[LTCook issue #168](https://github.com/markur4/LTCook/issues/168), and
+[LTCook issue #168](https://github.com/markur4/LTCook-classic/issues/168), and
 [dotfiles issue #21](https://github.com/markur4/dotfiles/issues/21).
 
 - [x] W0 — Prepare the shared Pass checkout in each repository and archive Pass 1 evidence.
@@ -63,6 +63,6 @@ merged as `7fe73773d55e8480cbb959806856f35646af4f29`. Its parents and tree
 matched the reviewed scope, the applied skill matched the merged source,
 and the linked dotfiles issue, Pass branch and worktree were reconciled.
 
-[LTCook #170](https://github.com/markur4/LTCook/pull/170) merged as
+[LTCook #170](https://github.com/markur4/LTCook-classic/pull/170) merged as
 `4fa700d3d54e160c8427cafd58827768ef569a79`. The expected parents, reviewed
 tree `34423d`, local target, and Pass branch and worktree cleanup were verified.

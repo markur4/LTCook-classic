@@ -105,7 +105,7 @@ def test_stable_ci_reuses_only_successful_equivalent_rc_evidence(
         }
 
     monkeypatch.setattr(release_assets, "_api_object", ci_runs)
-    assert release_assets.reuse_rc("markur4/LTCook", stable) is (
+    assert release_assets.reuse_rc("markur4/LTCook-classic", stable) is (
         change == "version-only"
     )
 
@@ -162,4 +162,4 @@ def test_hosted_gate_watches_the_exact_tag_push(tmp_path: Path, monkeypatch) -> 
         f"--workflow ci.yml --event push --branch v0.2.0rc1 --commit {commit}"
         in listing
     )
-    assert watching == "run watch --repo markur4/LTCook 24601 --exit-status"
+    assert watching == "run watch --repo markur4/LTCook-classic 24601 --exit-status"

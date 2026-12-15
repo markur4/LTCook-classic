@@ -1,6 +1,6 @@
 # Catalog Goal plan
 
-[Goal and accepted decisions](Goal-Catalog.md) · [Issue #159](https://github.com/markur4/LTCook/issues/159)
+[Goal and accepted decisions](Goal-Catalog.md) · [Issue #159](https://github.com/markur4/LTCook-classic/issues/159)
 
 Each Pass starts from the integrated predecessor on `main` and uses one worktree, branch, draft PR, and independent combined review. The coordinator records verification and checked revisions in the PR and integrates under the current repository policy. The user approved the three-Pass sequence. A material change to the agreed scope or prerequisites requires a decision before the affected work proceeds.
 
@@ -10,7 +10,7 @@ Deliver one normalized inventory and bounded read-only adapters. Integrate with 
 
 The packaged Chromium acceptance uses the real runtime and Paseo plugin. Start with zero agents, open the independent Catalog and inspect a representative entry. Open a native session, follow Activity to the same entry in its agent scope, and open the correct authorized source range in another Git worktree. Discovery runs with zero model calls. Document which claims each harness can confirm.
 
-[Pass 1 implementation plan](PLAN.md) · [Merged PR #163](https://github.com/markur4/LTCook/pull/163)
+[Pass 1 implementation plan](PLAN.md) · [Merged PR #163](https://github.com/markur4/LTCook-classic/pull/163)
 
 ## Pass 2 — Catalog GUI and Activity
 
@@ -20,7 +20,7 @@ The detail view shows original provenance, dependencies, permissions and restric
 
 The Activity panel shows counts qualified by coverage and gives direct links to the selected native session and category. Subagent entries link directly without an intervening conversation open. Exercise navigation and refresh races in the packaged app, including desktop and compact layouts and a return from file navigation.
 
-[Pass 2 implementation plan](gui/PLAN.md) · [Merged PR #165](https://github.com/markur4/LTCook/pull/165)
+[Pass 2 implementation plan](gui/PLAN.md) · [Merged PR #165](https://github.com/markur4/LTCook-classic/pull/165)
 
 ## Pass 3 — Instruction Audit and comparison
 

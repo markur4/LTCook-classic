@@ -30,7 +30,7 @@ ENTRY = """
 - **Problem:** The old reference makes it hard to find the operative issue.
   This is a wrapped continuation.
 - **Expected outcome:** The active work links to the operative issue.
-- **Issue:** https://github.com/markur4/LTCook/issues/42
+- **Issue:** https://github.com/markur4/LTCook-classic/issues/42
 - **Revisit when:** The operative issue is confirmed.
 - **Evidence:** [Contribution details](CONTRIBUTING.md#issues-and-backlog).
 """

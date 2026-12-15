@@ -20,7 +20,7 @@ result. These were feasibility results with a scripted provider.
 The experiment and its original instructions are preserved in immutable Git
 history. The later production candidate added custom packaging and runtime
 wiring but never shipped.
-[Experiment PR #186](https://github.com/markur4/LTCook/pull/186) ·
-[Experimental merge](https://github.com/markur4/LTCook/commit/2d1518a1eb032a88c17a9b11022626bde43c318d) ·
-[Production draft #198](https://github.com/markur4/LTCook/pull/198) ·
-[Withdrawn candidate](https://github.com/markur4/LTCook/commit/e2a04263e3d2be33af7e24b086167a414b3545da)
+[Experiment PR #186](https://github.com/markur4/LTCook-classic/pull/186) ·
+[Experimental merge](https://github.com/markur4/LTCook-classic/commit/2d1518a1eb032a88c17a9b11022626bde43c318d) ·
+[Production draft #198](https://github.com/markur4/LTCook-classic/pull/198) ·
+[Withdrawn candidate](https://github.com/markur4/LTCook-classic/commit/e2a04263e3d2be33af7e24b086167a414b3545da)

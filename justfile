@@ -22,7 +22,7 @@ PROJECT_STAGE := "prototype"
 # Keep publication and hosted CI gates independent in the committed policy.
 RELEASE_PYPI := "false"
 RELEASE_REQUIRE_CI := "false"
-export RELEASE_REPOSITORY := "markur4/LTCook"
+export RELEASE_REPOSITORY := "markur4/LTCook-classic"
 
 BUN := env_var_or_default("BUN", "bun")
 export UV_PROJECT_ENVIRONMENT := env_var_or_default("UV_PROJECT_ENVIRONMENT", justfile_directory() + "/.venv")

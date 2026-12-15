@@ -25,7 +25,7 @@ results and confirm the three targeted corrections in fresh sessions.
 
 Search and Team passed their fresh confirmations. Session Memory again returned
 the prefixed name. Its follow-ups correctly described the registered tool and
-the procedure. The case retains its failed verdict. [Issue #155](https://github.com/markur4/LTCook/issues/155)
+the procedure. The case retains its failed verdict. [Issue #155](https://github.com/markur4/LTCook-classic/issues/155)
 tracks the remaining naming defect.
 
 Hosted GPT-6 Luna at medium reasoning completed all 13 cases and three focused

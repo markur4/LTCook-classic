@@ -120,7 +120,7 @@ for match in re.finditer(r"^## (.+)$", backlog, re.MULTILINE):
         errors.append(f"Invalid issue classification heading: {match[0]}")
     section = re.split(r"^#{1,2} ", backlog[match.end():], maxsplit=1, flags=re.MULTILINE)[0]
     issue = re.search(
-        r"^- \*\*Issue:\*\* https://github\.com/markur4/LTCook/issues/([1-9]\d*)$",
+        r"^- \*\*Issue:\*\* https://github\.com/markur4/LTCook-classic/issues/([1-9]\d*)$",
         section,
         re.MULTILINE,
     )

@@ -15,7 +15,7 @@ preview showed two file changes. The replacement deployed with exact byte
 parity, the old file is absent, and fresh Pi and Codex each exposed the
 replacement once. The dotfiles merge was `b88b65b98c8aa5c0f86c4a37767d54b2280d4d3c`.
 
-[LTCook #177](https://github.com/markur4/LTCook/pull/177) merged as
+[LTCook #177](https://github.com/markur4/LTCook-classic/pull/177) merged as
 `b48c14c07c30bf262bec02412ff344af4232f9e7`. The final RIED tree passed
 `just check` and `just test` (772 Bun, two optional skips, 310 Python).
 The prior implementation snapshot passed the native Paseo workspace test,

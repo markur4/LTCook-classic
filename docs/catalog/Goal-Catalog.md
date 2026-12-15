@@ -2,7 +2,7 @@
 
 Give LTCook one read-only inventory of tools, instructions, and skills. Operators can inspect it globally, browse evidence for a selected agent session, open the sources, compare agents, and use the same inventory in Instruction Audit.
 
-The user approved all three Passes on December 1, 2026. [Issue #159](https://github.com/markur4/LTCook/issues/159) records the durable scope. [Goal plan](Goal-Plan-Catalog.md) describes the sequence. [Pass 1 plan](PLAN.md) and its [checklist](TODO.md) record the first implementation.
+The user approved all three Passes on December 1, 2026. [Issue #159](https://github.com/markur4/LTCook-classic/issues/159) records the durable scope. [Goal plan](Goal-Plan-Catalog.md) describes the sequence. [Pass 1 plan](PLAN.md) and its [checklist](TODO.md) record the first implementation.
 
 ## Discovery and access
 
